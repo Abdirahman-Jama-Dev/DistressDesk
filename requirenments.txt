@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+pydantic
+SQLAlchemy
+alembic
+httpx
+pandas
+beautifulsoup4
+lxml
+python-dateutil
+pydantic-settings
